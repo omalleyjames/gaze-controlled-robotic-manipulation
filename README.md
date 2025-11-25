@@ -55,20 +55,21 @@ This allows experimentation without the robot hardware.
 ---
 
 ## 📁 Repository Structure
+```text
 .
 ├── README.md
 │
 ├── figures/
-│ ├── object_detection_example.png
-│ └── system_architecture.png
+│   ├── object_detection_example.png
+│   └── system_architecture.png
 │
 ├── python/
-│ └── final_code.py
+│   └── final_code.py
 │
 └── matlab/
-├── AdaptiveKalmanFilter.m
-├── main.m
-├── making_gaze_data.m
-└── simulated_gaze.xlsx
-
+    ├── AdaptiveKalmanFilter.m
+    ├── main.m
+    ├── making_gaze_data.m
+    └── simulated_gaze.xlsx
+```
 > Note: The xArm API (`from xarm.wrapper import XArmAPI`) requires the vendor SDK.
